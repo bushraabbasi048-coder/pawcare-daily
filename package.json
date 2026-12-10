@@ -1,0 +1,8 @@
+{
+  "name": "pawcare-daily",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PawCare Daily static website with serverless form handlers",
+  "scripts": { "build:pages": "python3 build_src/build.py", "dev": "npx serve ." },
+  "engines": { "node": ">=18" }
+}
